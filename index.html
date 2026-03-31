@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktail Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Cocktail Explorer</h1>
+      <p>
+        Ichimliklarni nomi, ingredienti, category yoki glass bo‘yicha qidiring
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Masalan: lem, lemon, coffee, vodka, martini..."
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="quick-tags">
+        <button class="tag-btn" data-value="vodka">Vodka</button>
+        <button class="tag-btn" data-value="lemon">Lemon</button>
+        <button class="tag-btn" data-value="coffee">Coffee</button>
+        <button class="tag-btn" data-value="gin">Gin</button>
+        <button class="tag-btn" data-value="martini">Martini</button>
+        <button class="tag-btn" data-value="rum">Rum</button>
+      </div>
+    </header>
+
+    <div id="status" class="status">Loading cocktails...</div>
+
+    <section id="resultsInfo" class="results-info"></section>
+
+    <section id="drinksContainer" class="drinks-grid"></section>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
